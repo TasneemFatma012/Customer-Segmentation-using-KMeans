@@ -3,9 +3,14 @@
 ## Project Overview
 This project focuses on customer segmentation using the K-Means clustering algorithm. It groups customers based on their annual income and spending score.
 
+## Elbow Method
+
+![Elbow Method](Elbow_Method.png)
+
 ## Cluster Visualization
 
 ![K-Means Cluster Visualization](cluster_visualization.png)
+
 
 ## Technologies Used
 - Python
